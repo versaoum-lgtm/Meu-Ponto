@@ -37,7 +37,7 @@ small{color:var(--mu)}
 <button id="pdf">Baixar PDF da quinzena</button><p id="pmsg" role="status"></p><small>Entram os dias com código no mês escolhido no Histórico.</small></section>
 </main><script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
 <script>
-const C={"13A":"Hora extra a compensar","14A":"Hora a menos compensada","14BH":"Folga com banco de horas","20A":"Omissão de ponto abonado","20C":"Recesso","50A":"Serviço externo","51A":"Relógio quebrado ou sem energia","60A":"Hora extra autorizada (2ª a sábado)","61A":"Hora extra autorizada (domingo e feriado)","70A":"Atestado médico com carimbo e CID","71A":"Atestado médico (filho menor)","82A":"Falta abonada","83A":"Folga eleitoral","85A":"Juízo, vestibular, licenças, casamento, falecimento, doação de sangue"};
+const C={"13A":"Hora extra a compensar","14A":"Hora a menos compensada","14BH":"Folga com banco de horas","20A":"Omissão de ponto abonado","20C":"Recesso","50A":"Serviço externo","51A":"Relógio quebrado ou sem energia","60A":"Hora extra autorizada (2ª a sábado)","61A":"Hora extra autorizada (domingo e feriado)","70A":"Atestado médico com carimbo e CID","71A":"Atestado médico (filho menor)","82A":"Falta abonada","83A":"Folga eleitoral","85A":"Juízo, vestibular, licenças, casamento, falecimento, doação de sangue", "72B":"Falta justificada"};
 const M="JUSTIFICATIVA DE PONTO\n\nData: {data}\nCódigo: {codigo}\nEntrada: {entrada}\nSaída: {saida}\nMotivo: {motivo}\n\nSolicito o ajuste do registro acima.\n\nAssinatura: ____________________";
 const $=i=>document.getElementById(i);
 let db={dias:{},modelo:M};
