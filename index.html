@@ -53,7 +53,7 @@ function calc(d,r){
  const w=(x,y)=>{if(!x||!y)return 0;const tol=(v,p)=>util&&Math.abs(v-p)<=10?p:v,a=tol(min(x),480),b=tol(min(y),1020);return Math.max(0,b-a-Math.max(0,Math.min(b,780)-Math.max(a,720)))};
  let e=r.e,s=r.s;const al=r.al||"dia",E=al!=="saida",S=al!=="entrada";
  if(util&&["20C","50A","70A","71A","82A","83A","85A"].includes(r.cod)){if(E)e=e&&e<"08:00"?e:"08:00";if(S)s=s&&s>"17:00"?s:"17:00"}
- if(util&&["20A","51A"].includes(r.cod)){if(E)e=e||"08:00";if(S)s=s||"17:00"}
+ if(util&&["20A","51A","72B"].includes(r.cod)){if(E)e=e||"08:00";if(S)s=s||"17:00"}
  const t=w(r.e,r.s),pend=!(e&&s)&&!["13A","14A","14BH","60A","61A"].includes(r.cod)&&!!(util||e||s);
  return{t,saldo:pend?0:w(e,s)-meta,pend}
 }
